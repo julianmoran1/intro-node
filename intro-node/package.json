@@ -1,0 +1,8 @@
+{
+  "name": "intro-node",
+  "author": "julian",
+  "type": "module",
+  "dependencies": {
+    "ms": "^2.1.3"
+  }
+}
